@@ -4,10 +4,12 @@ using UnityEngine;
 
 public class player : MonoBehaviour
 {   
+    private Rigidbody2D rb2d;
+    public float speed = 10;
     // Start is called before the first frame update
     void Start()
     {
-        
+        rb2d = GetComponent<Rigidbody2D>();
     }
 
     // Update is called once per frame
@@ -18,6 +20,5 @@ public class player : MonoBehaviour
      pos.x = mousePos.x;
      pos.y = mousePos.y;
      transform.position = pos;   
-
     }
 }
